@@ -1,0 +1,1091 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lilita+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    /* Replaced gradient with soft neumorphic background */
+    background: #e8e4d9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Replaced glass morphism with neumorphism effect */
+.glass-navbar {
+    width: 90vw;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-radius: 20px;
+    background: #e8e4d9;
+    box-shadow: 8px 8px 16px #c4c0b5, -8px -8px 16px #ffffff;
+    margin-top: 20px;
+}
+
+/* Fixed social icons alignment and spacing */
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+    border-radius: 50%;
+    /* Added neumorphic effect to social icons */
+    box-shadow: 4px 4px 8px #c4c0b5, -4px -4px 8px #ffffff;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+    /* Inverted shadow on hover for pressed effect */
+    box-shadow: inset 4px 4px 8px #c4c0b5, inset -4px -4px 8px #ffffff;
+}
+
+.social-icons a {
+    text-decoration: none;
+}
+
+/* Navigation links */
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-family: "Josefin Sans", serif;
+    font-size: 1.2rem;
+    /* Changed to warm brown color for neumorphism */
+    color: #8b6914;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 12px;
+}
+
+.nav-links a:hover {
+    /* Added neumorphic pressed effect on hover */
+    box-shadow: inset 4px 4px 8px #c4c0b5, inset -4px -4px 8px #ffffff;
+    color: #f94144;
+}
+
+.hamburger-menu {
+    display: none;
+    cursor: pointer;
+    z-index: 10;
+    padding: 8px;
+    border-radius: 50%;
+    /* Added neumorphic effect to hamburger menu */
+    box-shadow: 4px 4px 8px #c4c0b5, -4px -4px 8px #ffffff;
+}
+
+.hamburger-menu img {
+    width: 30px;
+    height: 30px;
+}
+
+/* Replaced gradient with neumorphic design */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e8e4d9;
+    border-radius: 30px;
+    box-shadow: 20px 20px 40px #c4c0b5, -20px -20px 40px #ffffff;
+    margin: 20px auto;
+    padding: 50px;
+    width: 90vw;
+}
+
+/* Text Section */
+.text-section {
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    text-align: center;
+    flex: 1;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    max-width: 100%;
+}
+
+.text-section h1 {
+    font-size: 2.2rem;
+    font-family: "Lilita One", serif;
+    font-weight: 500;
+    margin-bottom: 10px;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.text-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    /* Changed to coral accent color */
+    color: #f94144;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.text-section p {
+    font-family: "Poppins", serif;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Image Section */
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    /* Added neumorphic shadow to image */
+    box-shadow: 15px 15px 30px #c4c0b5, -15px -15px 30px #ffffff;
+}
+
+/* Replaced glass morphism with neumorphic design */
+#about-me {
+    width: 90vw;
+    margin: 20px auto;
+    text-align: center;
+    padding: 40px;
+    background: #e8e4d9;
+    box-shadow: 20px 20px 40px #c4c0b5, -20px -20px 40px #ffffff;
+    border-radius: 30px;
+}
+
+/* Headings */
+#about-me h1 {
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    font-size: 2.5rem;
+    font-family: "Lilita One", serif;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#about-me h2 {
+    font-family: "Lexend Giga", serif;
+    color: #f94144;
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding: 15px;
+}
+
+/* Row Layout */
+.about-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 30px 0;
+    padding: 20px;
+    /* Added subtle inset neumorphic effect */
+    background: #e8e4d9;
+    border-radius: 20px;
+    box-shadow: inset 8px 8px 16px #c4c0b5, inset -8px -8px 16px #ffffff;
+    /* Added container overflow fixes */
+    overflow: hidden;
+    min-width: 0;
+}
+
+.about-row.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Image Styles */
+.about-image img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 20px;
+    /* Added neumorphic shadow */
+    box-shadow: 12px 12px 24px #c4c0b5, -12px -12px 24px #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.02);
+}
+
+/* Text Content */
+.about-text {
+    flex: 1;
+    text-align: left;
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    max-width: 100%;
+}
+
+.about-text p {
+    font-family: "Poppins", serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Replaced glass morphism with neumorphic design */
+#about-kundalini {
+    width: 90vw;
+    /* Changed from 95vw to match about-me section */
+    margin: 20px auto;
+    text-align: center;
+    padding: 40px;
+    /* Changed from 50px to match about-me section */
+    background: #e8e4d9;
+    box-shadow: 20px 20px 40px #c4c0b5, -20px -20px 40px #ffffff;
+    border-radius: 30px;
+}
+
+#about-kundalini h1 {
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    font-size: 2.5rem;
+    font-family: "Lilita One", serif;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#about-kundalini h2 {
+    font-family: "Lexend Giga", serif;
+    color: #f94144;
+    font-size: 1.5rem;
+    /* Reduced from 1.8rem */
+    font-weight: 700;
+    padding: 15px;
+}
+
+/* Row styles */
+.about-kundalini .about-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px 0;
+    gap: 30px;
+    /* Reduced from 40px to match about-me section */
+    padding: 20px;
+    /* Reduced from 30px to match about-me section */
+    background: #e8e4d9;
+    border-radius: 20px;
+    box-shadow: inset 8px 8px 16px #c4c0b5, inset -8px -8px 16px #ffffff;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.about-kundalini .about-row.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Image styles */
+.about-kundalini .about-image img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 20px;
+    /* Added neumorphic shadow */
+    box-shadow: 12px 12px 24px #c4c0b5, -12px -12px 24px #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.about-kundalini .about-image img:hover {
+    transform: scale(1.02);
+}
+
+/* Text styles */
+.about-kundalini .about-text {
+    flex: 1;
+    text-align: left;
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    max-width: 100%;
+}
+
+.about-kundalini .about-text h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.about-kundalini .about-text p {
+    font-family: "Poppins", serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    /* Added text overflow fixes */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Replaced glass morphism with neumorphic design */
+#our-lineage {
+    width: 90vw;
+    margin: 20px auto;
+    text-align: center;
+    padding: 40px;
+    background: #e8e4d9;
+    box-shadow: 20px 20px 40px #c4c0b5, -20px -20px 40px #ffffff;
+    border-radius: 30px;
+}
+
+#our-lineage h1 {
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    font-size: 2.5rem;
+    font-family: "Lilita One", serif;
+    font-weight: 400;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Replaced lineage grid styling with single image container styling */
+.lineage-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    /* Increased from 20px to give more breathing room */
+    background: #e8e4d9;
+    border-radius: 25px;
+    box-shadow: 15px 15px 30px #c4c0b5, -15px -15px 30px #ffffff;
+    transition: all 0.3s ease;
+    margin: 20px 0;
+    /* Added margin for better spacing */
+}
+
+.lineage-image-container:hover {
+    box-shadow: inset 8px 8px 16px #c4c0b5, inset -8px -8px 16px #ffffff;
+}
+
+.lineage-image-container img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 20px;
+    /* Added neumorphic shadow */
+    box-shadow: 12px 12px 24px #c4c0b5, -12px -12px 24px #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.lineage-image-container img:hover {
+    transform: scale(1.02);
+}
+
+/* Grid styling - keeping for potential future use */
+.lineage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Individual lineage item styling */
+.lineage-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+/* Styling for the h2 element */
+.lineage-item h2 {
+    font-family: "Outfit", serif;
+    font-style: normal;
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    font-size: 1.3rem;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* Replaced glass morphism with neumorphic design */
+.guru-box {
+    background: #e8e4d9;
+    box-shadow: 15px 15px 30px #c4c0b5, -15px -15px 30px #ffffff;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.guru-box:hover {
+    /* Added subtle pressed effect on hover */
+    box-shadow: inset 8px 8px 16px #c4c0b5, inset -8px -8px 16px #ffffff;
+}
+
+.guru-box img {
+    width: 360px;
+    height: 460px;
+    display: block;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.guru-box img:hover {
+    transform: scale(1.01);
+}
+
+/* Replaced glass morphism with neumorphic design */
+.disclaimer {
+    width: 90vw;
+    padding: 40px;
+    border-radius: 30px;
+    background: #e8e4d9;
+    box-shadow: 20px 20px 40px #c4c0b5, -20px -20px 40px #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 20px;
+    /* Changed to warm brown color */
+    color: #5d4e37;
+}
+
+.disclaimer h1 {
+    /* Changed to warm brown color */
+    color: #5d4e37;
+    font-size: 2.5rem;
+    font-family: "Lilita One", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    padding: 15px;
+}
+
+.disclaimer p {
+    font-family: "Poppins", serif;
+    font-size: 1rem;
+    text-align: center;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+/* Updated mobile navigation with neumorphic design */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        position: fixed;
+        top: 80px;
+        right: 0;
+        width: 100%;
+        height: 490px;
+        z-index: 1000;
+        background: #e8e4d9;
+        box-shadow: 15px 15px 30px #c4c0b5, -15px -15px 30px #ffffff;
+        border-radius: 20px;
+        padding: 10px;
+        flex-direction: column;
+        align-items: center;
+        /* Changed from flex-end to center */
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .glass-navbar {
+        position: relative;
+        z-index: 999;
+    }
+
+    .nav-links.active {
+        display: flex;
+        transform: translateX(0);
+    }
+
+    .nav-links a {
+        padding: 20px;
+        color: #8b6914;
+        font-weight: 800;
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px;
+    }
+
+    .text-section {
+        width: 100%;
+    }
+
+    .image-section img {
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 425px) {
+    .home {
+        padding: 30px;
+    }
+
+    .text-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .text-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .text-section p {
+        font-size: 1rem;
+    }
+
+    .image-section img {
+        max-width: 250px;
+        height: auto;
+    }
+}
+
+@media (max-width: 375px) {
+    .home {
+        padding: 20px;
+    }
+
+    .text-section h1 {
+        font-size: 1.5rem;
+    }
+
+    .text-section h2 {
+        font-size: 1.4rem;
+    }
+
+    .text-section p {
+        font-size: 0.9rem;
+    }
+
+    .image-section img {
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 320px) {
+    .home {
+        padding: 15px;
+    }
+
+    .text-section h1 {
+        font-size: 1.3rem;
+    }
+
+    .text-section h2 {
+        font-size: 1.2rem;
+    }
+
+    .text-section p {
+        font-size: 0.85rem;
+    }
+
+    .image-section img {
+        max-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-row.reverse {
+        flex-direction: column;
+    }
+
+    .about-image {
+        order: -1;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-image img {
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 425px) {
+    #about-me {
+        padding: 20px;
+    }
+
+    #about-me h1 {
+        font-size: 1.8rem;
+    }
+
+    #about-me h2 {
+        font-size: 1.4rem;
+    }
+
+    .about-text p {
+        font-size: 0.95rem;
+    }
+
+    .about-image img {
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 375px) {
+    #about-me {
+        padding: 15px;
+    }
+
+    #about-me h1 {
+        font-size: 1.6rem;
+    }
+
+    #about-me h2 {
+        font-size: 1.3rem;
+    }
+
+    .about-text p {
+        font-size: 0.9rem;
+    }
+
+    .about-image img {
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 320px) {
+    #about-me {
+        padding: 10px;
+    }
+
+    #about-me h1 {
+        font-size: 1.4rem;
+    }
+
+    #about-me h2 {
+        font-size: 1.2rem;
+    }
+
+    .about-text p {
+        font-size: 0.85rem;
+    }
+
+    .about-image img {
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .lineage-grid {
+        grid-template-columns: 1fr;
+        place-content: center;
+    }
+
+    .guru-box img {
+        width: 400px;
+        height: 500px;
+        max-width: 600px;
+    }
+
+    /* Added responsive styling for lineage image */
+    .lineage-image-container {
+        padding: 15px;
+    }
+
+    .lineage-image-container img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 425px) {
+    .lineage-grid {
+        grid-template-columns: 1fr;
+        place-content: center;
+    }
+
+    .guru-box img {
+        width: 320px;
+        height: 450px;
+    }
+
+    /* Adjusted lineage image for smaller screens */
+    .lineage-image-container {
+        padding: 10px;
+    }
+
+    .lineage-image-container img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 375px) {
+    .lineage-grid {
+        grid-template-columns: 1fr;
+        place-content: center;
+    }
+
+    .guru-box img {
+        width: 290px;
+        height: 400px;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 320px) {
+    .lineage-grid {
+        grid-template-columns: 1fr;
+        place-content: center;
+    }
+
+    .guru-box img {
+        width: 250px;
+        height: 300px;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-kundalini .about-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-kundalini .about-row.reverse {
+        flex-direction: column;
+    }
+
+    .about-kundalini .about-image {
+        order: -1;
+    }
+
+    .about-kundalini .about-text {
+        order: 1;
+        text-align: center;
+    }
+
+    .about-kundalini .about-image img {
+        width: 400px;
+        height: 500px;
+    }
+}
+
+@media (max-width: 425px) {
+    .about-kundalini .about-image img {
+        width: 300px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 375px) {
+    .about-kundalini .about-image img {
+        width: 280px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 320px) {
+    .about-kundalini .about-image img {
+        width: 250px;
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .disclaimer {
+        width: 90vw;
+        padding: 15px;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .disclaimer h1 {
+        font-size: 2rem;
+        padding: 8px;
+    }
+
+    .disclaimer p {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+        line-height: 1.5;
+    }
+}
+
+@media (max-width: 425px) {
+    .disclaimer {
+        width: 90vw;
+        padding: 12px;
+    }
+
+    .disclaimer h1 {
+        font-size: 1.8rem;
+    }
+
+    .disclaimer p {
+        font-size: 0.8rem;
+        padding: 6px 10px;
+    }
+}
+
+@media (max-width: 375px) {
+    .disclaimer {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .disclaimer h1 {
+        font-size: 1.6rem;
+    }
+
+    .disclaimer p {
+        font-size: 0.75rem;
+        padding: 5px 8px;
+    }
+}
+
+@media (max-width: 320px) {
+    .disclaimer {
+        width: 90%;
+        padding: 8px;
+    }
+
+    .disclaimer h1 {
+        font-size: 1.4rem;
+    }
+
+    .disclaimer p {
+        font-size: 0.7rem;
+        padding: 4px 6px;
+        line-height: 1.4;
+    }
+}
+
+/* Added read more button styling */
+.read-more-btn {
+    background: #e8e4d9;
+    border: none;
+    color: #f94144;
+    font-family: "Poppins", serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 8px 8px 16px #c4c0b5, -8px -8px 16px #ffffff;
+    transition: all 0.3s ease;
+}
+
+.read-more-btn:hover {
+    box-shadow: inset 4px 4px 8px #c4c0b5, inset -4px -4px 8px #ffffff;
+    transform: scale(0.98);
+}
+
+.read-more-btn:active {
+    box-shadow: inset 6px 6px 12px #c4c0b5, inset -6px -6px 12px #ffffff;
+}
+
+/* Added contact form styling with neumorphism design */
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: "Poppins", serif;
+    font-weight: 600;
+    color: #5d4e37;
+    font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 15px;
+    background: #e8e4d9;
+    box-shadow: inset 8px 8px 16px #c4c0b5, inset -8px -8px 16px #ffffff;
+    font-family: "Poppins", serif;
+    font-size: 1rem;
+    color: #5d4e37;
+    transition: all 0.3s ease;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    box-shadow: inset 6px 6px 12px #c4c0b5, inset -6px -6px 12px #ffffff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #8b7355;
+    opacity: 0.8;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+    min-width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    cursor: pointer;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 18px 30px;
+    background: #e8e4d9;
+    border: none;
+    border-radius: 20px;
+    color: #f94144;
+    font-family: "Poppins", serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 12px 12px 24px #c4c0b5, -12px -12px 24px #ffffff;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    box-shadow: inset 8px 8px 16px #c4c0b5, inset -8px -8px 16px #ffffff;
+    transform: scale(0.98);
+}
+
+.submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.form-status {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.form-status .success {
+    color: #28a745;
+    font-weight: 600;
+    padding: 15px;
+    background: #e8e4d9;
+    border-radius: 15px;
+    box-shadow: inset 4px 4px 8px #c4c0b5, inset -4px -4px 8px #ffffff;
+}
+
+.form-status .error {
+    color: #dc3545;
+    font-weight: 600;
+    padding: 15px;
+    background: #e8e4d9;
+    border-radius: 15px;
+    box-shadow: inset 4px 4px 8px #c4c0b5, inset -4px -4px 8px #ffffff;
+}
+
+/* Mobile responsiveness for contact form */
+@media (max-width: 768px) {
+    .contact-form {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+
+    .submit-btn {
+        padding: 15px 25px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 425px) {
+    .checkbox-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .checkbox-group input[type="checkbox"] {
+        margin-top: 0;
+    }
+
+    .form-group label {
+        font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+}
